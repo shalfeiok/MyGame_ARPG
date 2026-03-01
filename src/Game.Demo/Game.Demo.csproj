@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Veldrid" />
+    <PackageReference Include="Veldrid.Sdl2" />
+    <PackageReference Include="Veldrid.StartupUtilities" />
+    <PackageReference Include="ImGui.NET" />
+    <PackageReference Include="Microsoft.Extensions.Logging" />
+    <PackageReference Include="System.Text.Json" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Game/Platform/Game.Platform.csproj" />
+    <ProjectReference Include="../Game/Render/Game.Render.csproj" />
+    <ProjectReference Include="../Game/Engine/Game.Engine.csproj" />
+    <ProjectReference Include="../Game/Domain/Game.Domain.csproj" />
+    <ProjectReference Include="../Game/Application/Game.Application.csproj" />
+    <ProjectReference Include="../Game/Infrastructure/Game.Infrastructure.csproj" />
+    <ProjectReference Include="../Game/UI/Game.UI.csproj" />
+  </ItemGroup>
+</Project>
