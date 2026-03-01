@@ -7,8 +7,9 @@
   <ItemGroup>
     <PackageReference Include="ImGui.NET" />
   </ItemGroup>
+
   <ItemGroup>
-    <ProjectReference Include="../Game/Application/Game.Application.csproj" />
-    <ProjectReference Include="../Game/Domain/Game.Domain.csproj" />
+    <ProjectReference Include="../Game.Application/Game.Application.csproj" />
+    <ProjectReference Include="../Game.Domain/Game.Domain.csproj" />
   </ItemGroup>
 </Project>

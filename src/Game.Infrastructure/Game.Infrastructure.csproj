@@ -8,8 +8,9 @@
     <PackageReference Include="Microsoft.Extensions.Logging" />
     <PackageReference Include="System.Text.Json" Version="8.0.0" />
   </ItemGroup>
+
   <ItemGroup>
-    <ProjectReference Include="../Game/Application/Game.Application.csproj" />
-    <ProjectReference Include="../Game/Domain/Game.Domain.csproj" />
+    <ProjectReference Include="../Game.Application/Game.Application.csproj" />
+    <ProjectReference Include="../Game.Domain/Game.Domain.csproj" />
   </ItemGroup>
 </Project>

@@ -9,7 +9,8 @@
     <PackageReference Include="Veldrid.Sdl2" />
     <PackageReference Include="Veldrid.StartupUtilities" />
   </ItemGroup>
+
   <ItemGroup>
-    <ProjectReference Include="../Game/Platform/Game.Platform.csproj" />
+    <ProjectReference Include="../Game.Platform/Game.Platform.csproj" />
   </ItemGroup>
 </Project>

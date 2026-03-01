@@ -12,8 +12,9 @@
     <PackageReference Include="xunit.runner.visualstudio" />
     <PackageReference Include="FluentAssertions" />
   </ItemGroup>
+
   <ItemGroup>
-    <ProjectReference Include="../../src/Game/Demo/Game.Demo.csproj" />
-    <ProjectReference Include="../../src/Game/Domain/Game.Domain.csproj" />
+    <ProjectReference Include="../../src/Game.Demo/Game.Demo.csproj" />
+    <ProjectReference Include="../../src/Game.Domain/Game.Domain.csproj" />
   </ItemGroup>
 </Project>
